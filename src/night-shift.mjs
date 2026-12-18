@@ -14,7 +14,7 @@ const RUNS = path.join(ROOT, process.env.NIGHT_SHIFT_RUNS ?? "runs");
 const STATE_FILE = path.join(RUNS, "state.json");
 const HOURS = Number(process.env.NIGHT_SHIFT_HOURS ?? 6.25);
 const CYCLE_MINUTES = Number(process.env.NIGHT_SHIFT_CYCLE_MINUTES ?? 15);
-const REPOS = (process.env.NIGHT_SHIFT_REPOS ?? "aayush10shah-tech/night-shift,future-agi/omega")
+const REPOS = (process.env.NIGHT_SHIFT_REPOS ?? "aayush10shah-tech/night-shift,tirioncode/tirion,ollama/ollama")
   .split(",")
   .map((repo) => repo.trim())
   .filter(Boolean);

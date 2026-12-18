@@ -28,13 +28,13 @@ npm start            # runs/night-shift.log, runs/events.jsonl, runs/state.json
 npm test
 ```
 
-Settings, all optional: `NIGHT_SHIFT_REPOS` (comma-separated `owner/repo`, default this repo and `future-agi/omega`), `NIGHT_SHIFT_HOURS` (default 6.25), `NIGHT_SHIFT_CYCLE_MINUTES` (default 15), `NIGHT_SHIFT_MODEL` (default `ollama:qwen3.5:4b`), `NIGHT_SHIFT_RUNS` (output folder, default `runs`).
+Settings, all optional: `NIGHT_SHIFT_REPOS` (comma-separated `owner/repo`, default this repo, `tirioncode/tirion` and `ollama/ollama`), `NIGHT_SHIFT_HOURS` (default 6.25), `NIGHT_SHIFT_CYCLE_MINUTES` (default 15), `NIGHT_SHIFT_MODEL` (default `ollama:qwen3.5:4b`), `NIGHT_SHIFT_RUNS` (output folder, default `runs`).
 
 ## Limits
 
 - It proposes labels; it does not apply them, comment, or close anything. A person reads the sheet.
 - A 4B local model mislabels some issues. The parser accepts only the six labels and only duplicate ids it was shown, so a confused answer is dropped and retried next cycle, not written down.
-- Unauthenticated GitHub requests are limited to 60 an hour; the crew makes about 8.
+- Unauthenticated GitHub requests are limited to 60 an hour; the crew makes about 12.
 - The Omega SDK states Node 22.18 or later. This project uses only its plain agent API and was run on Node 20.12; Omega's governed sandbox did not run on Windows here, so it is not used.
 - If the computer sleeps, the shift sleeps too; the log shows the gap.
 
