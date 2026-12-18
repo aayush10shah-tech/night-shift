@@ -4,7 +4,7 @@ import { agent, runAgent } from "@future-agi/omega-sdk";
 export const MODEL = process.env.NIGHT_SHIFT_MODEL ?? "ollama:qwen3.5:4b";
 export const LABELS = ["bug", "feature", "docs", "question", "needs-repro", "chore"];
 const PRIORITIES = ["high", "normal", "low"];
-const MODEL_TIMEOUT_MS = 240_000;
+const MODEL_TIMEOUT_MS = 600_000;
 
 const triager = agent({
   id: "triager",
