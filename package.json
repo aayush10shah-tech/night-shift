@@ -1,0 +1,19 @@
+{
+  "name": "night-shift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small crew of Omega agents that triages GitHub issues, checks dependencies and runs the tests overnight, survives being killed, and leaves a morning report.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Aayush Shah",
+  "scripts": {
+    "start": "node src/night-shift.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@future-agi/omega-sdk": "1.5.0"
+  }
+}
