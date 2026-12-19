@@ -1,0 +1,38 @@
+{"at":"2026-12-18T04:18:01.590Z","agent":"system","message":"shift started on ollama:qwen3.5:4b; repos aayush10shah-tech/night-shift, tirioncode/tirion, ollama/ollama; ends 2026-12-18T10:33:01.588Z"}
+{"at":"2026-12-18T04:18:01.607Z","agent":"system","message":"cycle 1 begins"}
+{"at":"2026-12-18T04:18:01.809Z","agent":"triage","message":"aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle"}
+{"at":"2026-12-18T04:18:02.090Z","agent":"triage","message":"tirioncode/tirion: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T04:18:02.699Z","agent":"triage","message":"ollama/ollama: 2 open issues read, 2 not yet triaged"}
+{"at":"2026-12-18T04:20:28.498Z","agent":"triage","message":"ollama/ollama#20655 -> bug, high: Environment variable OLLAMA_FLASH_ATTENTION=0 fails to prevent kernel crashes in llama-server."}
+{"at":"2026-12-18T04:21:19.148Z","agent":"system","message":"picked up again from cycle 1, step 2 of 6 (triage)"}
+{"at":"2026-12-18T04:25:19.167Z","agent":"triage","message":"ollama/ollama#20654 skipped (the model did not answer in time); it stays in the queue"}
+{"at":"2026-12-18T04:25:19.186Z","agent":"dedupe","message":"1 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-18T04:25:19.476Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-18T04:25:22.786Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-18T04:25:22.790Z","agent":"system","message":"cycle 1 done; 1 issues on the sheet"}
+{"at":"2026-12-18T04:26:32.556Z","agent":"system","message":"picked up again from cycle 2, step 1 of 6 (fetch)"}
+{"at":"2026-12-18T04:33:01.602Z","agent":"system","message":"cycle 2 begins"}
+{"at":"2026-12-18T04:33:01.889Z","agent":"triage","message":"aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle"}
+{"at":"2026-12-18T04:33:02.193Z","agent":"triage","message":"tirioncode/tirion: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T04:33:02.758Z","agent":"triage","message":"ollama/ollama: 2 open issues read, 1 not yet triaged"}
+{"at":"2026-12-18T04:38:58.806Z","agent":"triage","message":"ollama/ollama#20654 -> bug, normal: Inference fails with token repeat limit error on specific model/hardware."}
+{"at":"2026-12-18T04:38:58.816Z","agent":"dedupe","message":"1 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-18T04:38:59.155Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-18T04:39:01.747Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-18T04:39:01.751Z","agent":"system","message":"cycle 2 done; 2 issues on the sheet"}
+{"at":"2026-12-18T04:48:01.597Z","agent":"system","message":"cycle 3 begins"}
+{"at":"2026-12-18T04:48:01.814Z","agent":"triage","message":"aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle"}
+{"at":"2026-12-18T04:48:02.091Z","agent":"triage","message":"tirioncode/tirion: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T04:48:02.615Z","agent":"triage","message":"ollama/ollama: 2 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T04:48:02.624Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-18T04:48:02.986Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-18T04:48:05.590Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-18T04:48:05.595Z","agent":"system","message":"cycle 3 done; 2 issues on the sheet"}
+{"at":"2026-12-18T05:03:01.599Z","agent":"system","message":"cycle 4 begins"}
+{"at":"2026-12-18T05:03:01.894Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T05:03:02.162Z","agent":"triage","message":"tirioncode/tirion: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T05:03:02.666Z","agent":"triage","message":"ollama/ollama: 2 open issues read, 0 not yet triaged"}
+{"at":"2026-12-18T05:03:02.681Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-18T05:03:03.032Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-18T05:03:05.544Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-18T05:03:05.547Z","agent":"system","message":"cycle 4 done; 2 issues on the sheet"}

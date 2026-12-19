@@ -1,0 +1,38 @@
+2026-12-18T04:18:01.590Z  system   shift started on ollama:qwen3.5:4b; repos aayush10shah-tech/night-shift, tirioncode/tirion, ollama/ollama; ends 2026-12-18T10:33:01.588Z
+2026-12-18T04:18:01.607Z  system   cycle 1 begins
+2026-12-18T04:18:01.809Z  triage   aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle
+2026-12-18T04:18:02.090Z  triage   tirioncode/tirion: 0 open issues read, 0 not yet triaged
+2026-12-18T04:18:02.699Z  triage   ollama/ollama: 2 open issues read, 2 not yet triaged
+2026-12-18T04:20:28.498Z  triage   ollama/ollama#20655 -> bug, high: Environment variable OLLAMA_FLASH_ATTENTION=0 fails to prevent kernel crashes in llama-server.
+2026-12-18T04:21:19.148Z  system   picked up again from cycle 1, step 2 of 6 (triage)
+2026-12-18T04:25:19.167Z  triage   ollama/ollama#20654 skipped (the model did not answer in time); it stays in the queue
+2026-12-18T04:25:19.186Z  dedupe   1 new issues compared, 0 possible duplicates
+2026-12-18T04:25:19.476Z  deps     1 packages checked, all current
+2026-12-18T04:25:22.786Z  tests    13 tests passed
+2026-12-18T04:25:22.790Z  system   cycle 1 done; 1 issues on the sheet
+2026-12-18T04:26:32.556Z  system   picked up again from cycle 2, step 1 of 6 (fetch)
+2026-12-18T04:33:01.602Z  system   cycle 2 begins
+2026-12-18T04:33:01.889Z  triage   aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle
+2026-12-18T04:33:02.193Z  triage   tirioncode/tirion: 0 open issues read, 0 not yet triaged
+2026-12-18T04:33:02.758Z  triage   ollama/ollama: 2 open issues read, 1 not yet triaged
+2026-12-18T04:38:58.806Z  triage   ollama/ollama#20654 -> bug, normal: Inference fails with token repeat limit error on specific model/hardware.
+2026-12-18T04:38:58.816Z  dedupe   1 new issues compared, 0 possible duplicates
+2026-12-18T04:38:59.155Z  deps     1 packages checked, all current
+2026-12-18T04:39:01.747Z  tests    13 tests passed
+2026-12-18T04:39:01.751Z  system   cycle 2 done; 2 issues on the sheet
+2026-12-18T04:48:01.597Z  system   cycle 3 begins
+2026-12-18T04:48:01.814Z  triage   aayush10shah-tech/night-shift: could not read issues (GitHub answered 404 for aayush10shah-tech/night-shift); trying again next cycle
+2026-12-18T04:48:02.091Z  triage   tirioncode/tirion: 0 open issues read, 0 not yet triaged
+2026-12-18T04:48:02.615Z  triage   ollama/ollama: 2 open issues read, 0 not yet triaged
+2026-12-18T04:48:02.624Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-18T04:48:02.986Z  deps     1 packages checked, all current
+2026-12-18T04:48:05.590Z  tests    13 tests passed
+2026-12-18T04:48:05.595Z  system   cycle 3 done; 2 issues on the sheet
+2026-12-18T05:03:01.599Z  system   cycle 4 begins
+2026-12-18T05:03:01.894Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-18T05:03:02.162Z  triage   tirioncode/tirion: 0 open issues read, 0 not yet triaged
+2026-12-18T05:03:02.666Z  triage   ollama/ollama: 2 open issues read, 0 not yet triaged
+2026-12-18T05:03:02.681Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-18T05:03:03.032Z  deps     1 packages checked, all current
+2026-12-18T05:03:05.544Z  tests    13 tests passed
+2026-12-18T05:03:05.547Z  system   cycle 4 done; 2 issues on the sheet

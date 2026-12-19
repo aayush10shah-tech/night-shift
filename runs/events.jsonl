@@ -1,0 +1,210 @@
+{"at":"2026-12-19T02:58:55.506Z","agent":"system","message":"shift started on ollama:qwen3.5:4b; repos aayush10shah-tech/night-shift, tirioncode/tirion, ollama/ollama; ends 2026-12-19T09:13:55.504Z"}
+{"at":"2026-12-19T02:58:55.515Z","agent":"system","message":"cycle 1 begins"}
+{"at":"2026-12-19T02:58:55.910Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T02:58:56.228Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 1 not yet triaged"}
+{"at":"2026-12-19T02:58:56.725Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 3 not yet triaged"}
+{"at":"2026-12-19T03:08:56.737Z","agent":"triage","message":"tirioncode/tirion#6 skipped (the model did not answer in time); it stays in the queue"}
+{"at":"2026-12-19T03:10:57.984Z","agent":"triage","message":"ollama/ollama#20671 skipped (Model stream stalled: Model provider ollama:qwen3.5:4b sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs; 2 attempts, each stalled). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).); it stays in the queue"}
+{"at":"2026-12-19T03:15:50.648Z","agent":"triage","message":"ollama/ollama#20669 -> bug, high: Regression causing Qwen3.8:27b-mlx to fail on macOS hardware."}
+{"at":"2026-12-19T03:17:17.047Z","agent":"triage","message":"ollama/ollama#20666 -> bug, normal: Windows uninstaller hangs indefinitely repeating taskkill calls for non-existent processes."}
+{"at":"2026-12-19T03:17:17.058Z","agent":"dedupe","message":"2 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T03:17:17.442Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T03:17:20.709Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T03:17:20.713Z","agent":"system","message":"cycle 1 done; 2 issues on the sheet"}
+{"at":"2026-12-19T03:17:20.732Z","agent":"system","message":"cycle 2 begins"}
+{"at":"2026-12-19T03:17:21.100Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:17:21.442Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 1 not yet triaged"}
+{"at":"2026-12-19T03:17:21.947Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 1 not yet triaged"}
+{"at":"2026-12-19T03:20:37.416Z","agent":"triage","message":"tirioncode/tirion#6 -> bug, high: The Windows installer archive is missing the required tirion-sandbox-spawner.exe executable."}
+{"at":"2026-12-19T03:22:26.841Z","agent":"triage","message":"ollama/ollama#20671 -> bug, high: Unquoted Windows autostart path creates a security vulnerability allowing arbitrary file execution."}
+{"at":"2026-12-19T03:22:26.851Z","agent":"dedupe","message":"2 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T03:22:27.208Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T03:22:29.760Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T03:22:29.765Z","agent":"system","message":"cycle 2 done; 4 issues on the sheet"}
+{"at":"2026-12-19T03:32:20.732Z","agent":"system","message":"cycle 3 begins"}
+{"at":"2026-12-19T03:32:21.082Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:32:21.436Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:32:21.913Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:32:21.929Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T03:32:22.269Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T03:32:24.795Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T03:32:24.799Z","agent":"system","message":"cycle 3 done; 4 issues on the sheet"}
+{"at":"2026-12-19T03:47:20.733Z","agent":"system","message":"cycle 4 begins"}
+{"at":"2026-12-19T03:47:21.182Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:47:21.582Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:47:22.110Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T03:47:22.117Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T03:47:22.447Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T03:47:24.965Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T03:47:24.969Z","agent":"system","message":"cycle 4 done; 4 issues on the sheet"}
+{"at":"2026-12-19T04:02:20.731Z","agent":"system","message":"cycle 5 begins"}
+{"at":"2026-12-19T04:02:21.089Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:02:21.493Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:02:22.061Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:02:22.068Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T04:02:22.421Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T04:02:24.970Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T04:02:24.974Z","agent":"system","message":"cycle 5 done; 4 issues on the sheet"}
+{"at":"2026-12-19T04:17:20.729Z","agent":"system","message":"cycle 6 begins"}
+{"at":"2026-12-19T04:17:21.033Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:17:21.391Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:17:21.858Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:17:21.865Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T04:17:22.216Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T04:17:24.710Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T04:17:24.714Z","agent":"system","message":"cycle 6 done; 4 issues on the sheet"}
+{"at":"2026-12-19T04:32:20.729Z","agent":"system","message":"cycle 7 begins"}
+{"at":"2026-12-19T04:32:21.035Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:32:21.808Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:32:22.325Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:32:22.333Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T04:32:22.660Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T04:32:25.108Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T04:32:25.112Z","agent":"system","message":"cycle 7 done; 4 issues on the sheet"}
+{"at":"2026-12-19T04:47:20.729Z","agent":"system","message":"cycle 8 begins"}
+{"at":"2026-12-19T04:47:21.104Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:47:21.481Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:47:21.912Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T04:47:21.927Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T04:47:22.236Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T04:47:24.623Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T04:47:24.627Z","agent":"system","message":"cycle 8 done; 4 issues on the sheet"}
+{"at":"2026-12-19T05:02:20.719Z","agent":"system","message":"cycle 9 begins"}
+{"at":"2026-12-19T05:02:21.010Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:02:21.305Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:02:21.757Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:02:21.773Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T05:02:22.113Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T05:02:24.509Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T05:02:24.513Z","agent":"system","message":"cycle 9 done; 4 issues on the sheet"}
+{"at":"2026-12-19T05:17:20.719Z","agent":"system","message":"cycle 10 begins"}
+{"at":"2026-12-19T05:17:21.043Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:17:21.310Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:17:21.727Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:17:21.735Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T05:17:21.970Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T05:17:24.586Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T05:17:24.590Z","agent":"system","message":"cycle 10 done; 4 issues on the sheet"}
+{"at":"2026-12-19T05:32:20.720Z","agent":"system","message":"cycle 11 begins"}
+{"at":"2026-12-19T05:32:21.223Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:32:21.649Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:32:22.032Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:32:22.049Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T05:32:22.405Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T05:32:24.826Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T05:32:24.830Z","agent":"system","message":"cycle 11 done; 4 issues on the sheet"}
+{"at":"2026-12-19T05:47:20.718Z","agent":"system","message":"cycle 12 begins"}
+{"at":"2026-12-19T05:47:21.001Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:47:21.282Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:47:21.776Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T05:47:21.792Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T05:47:22.114Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T05:47:24.539Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T05:47:24.543Z","agent":"system","message":"cycle 12 done; 4 issues on the sheet"}
+{"at":"2026-12-19T06:02:20.729Z","agent":"system","message":"cycle 13 begins"}
+{"at":"2026-12-19T06:02:21.016Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:02:21.335Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:02:21.763Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:02:21.770Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T06:02:22.066Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T06:02:24.580Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T06:02:24.584Z","agent":"system","message":"cycle 13 done; 4 issues on the sheet"}
+{"at":"2026-12-19T06:17:20.733Z","agent":"system","message":"cycle 14 begins"}
+{"at":"2026-12-19T06:17:21.105Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:17:21.462Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:17:22.111Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:17:22.127Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T06:17:22.484Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T06:17:25.104Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T06:17:25.117Z","agent":"system","message":"cycle 14 done; 4 issues on the sheet"}
+{"at":"2026-12-19T06:32:20.729Z","agent":"system","message":"cycle 15 begins"}
+{"at":"2026-12-19T06:32:21.038Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:32:21.390Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:32:21.870Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:32:21.877Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T06:32:22.153Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T06:32:24.735Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T06:32:24.739Z","agent":"system","message":"cycle 15 done; 4 issues on the sheet"}
+{"at":"2026-12-19T06:47:20.724Z","agent":"system","message":"cycle 16 begins"}
+{"at":"2026-12-19T06:47:21.122Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:47:21.533Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:47:21.977Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T06:47:21.986Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T06:47:22.360Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T06:47:25.263Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T06:47:25.267Z","agent":"system","message":"cycle 16 done; 4 issues on the sheet"}
+{"at":"2026-12-19T07:02:20.730Z","agent":"system","message":"cycle 17 begins"}
+{"at":"2026-12-19T07:02:21.037Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:02:21.390Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:02:21.903Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:02:21.912Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T07:02:23.207Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T07:02:26.125Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T07:02:26.129Z","agent":"system","message":"cycle 17 done; 4 issues on the sheet"}
+{"at":"2026-12-19T07:17:20.718Z","agent":"system","message":"cycle 18 begins"}
+{"at":"2026-12-19T07:17:21.031Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:17:21.379Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:17:21.831Z","agent":"triage","message":"ollama/ollama: 4 open issues read, 1 not yet triaged"}
+{"at":"2026-12-19T07:19:49.100Z","agent":"triage","message":"ollama/ollama#20679 -> feature, normal: User requests adding Muse Glimmer 1.5 model."}
+{"at":"2026-12-19T07:19:49.108Z","agent":"dedupe","message":"1 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T07:19:49.328Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T07:19:51.933Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T07:19:51.938Z","agent":"system","message":"cycle 18 done; 5 issues on the sheet"}
+{"at":"2026-12-19T07:32:20.729Z","agent":"system","message":"cycle 19 begins"}
+{"at":"2026-12-19T07:32:22.134Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:32:22.425Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:32:22.942Z","agent":"triage","message":"ollama/ollama: 4 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:32:22.950Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T07:32:23.558Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T07:32:26.917Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T07:32:26.922Z","agent":"system","message":"cycle 19 done; 5 issues on the sheet"}
+{"at":"2026-12-19T07:47:20.723Z","agent":"system","message":"cycle 20 begins"}
+{"at":"2026-12-19T07:47:21.085Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:47:21.357Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:47:21.889Z","agent":"triage","message":"ollama/ollama: 4 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T07:47:21.905Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T07:47:22.233Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T07:47:24.859Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T07:47:24.865Z","agent":"system","message":"cycle 20 done; 5 issues on the sheet"}
+{"at":"2026-12-19T08:02:20.721Z","agent":"system","message":"cycle 21 begins"}
+{"at":"2026-12-19T08:02:21.052Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:02:21.347Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:02:21.881Z","agent":"triage","message":"ollama/ollama: 4 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:02:21.889Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T08:02:22.276Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T08:02:24.452Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T08:02:24.456Z","agent":"system","message":"cycle 21 done; 5 issues on the sheet"}
+{"at":"2026-12-19T08:17:20.723Z","agent":"system","message":"cycle 22 begins"}
+{"at":"2026-12-19T08:17:21.020Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:17:21.364Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:17:21.886Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:17:21.902Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T08:17:22.236Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T08:17:24.515Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T08:17:24.519Z","agent":"system","message":"cycle 22 done; 5 issues on the sheet"}
+{"at":"2026-12-19T08:32:20.731Z","agent":"system","message":"cycle 23 begins"}
+{"at":"2026-12-19T08:32:21.097Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:32:21.420Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:32:21.887Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:32:21.900Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T08:32:22.244Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T08:32:24.594Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T08:32:24.598Z","agent":"system","message":"cycle 23 done; 5 issues on the sheet"}
+{"at":"2026-12-19T08:47:20.725Z","agent":"system","message":"cycle 24 begins"}
+{"at":"2026-12-19T08:47:21.090Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:47:21.412Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:47:21.954Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T08:47:21.970Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T08:47:22.147Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T08:47:24.683Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T08:47:24.687Z","agent":"system","message":"cycle 24 done; 5 issues on the sheet"}
+{"at":"2026-12-19T09:02:20.729Z","agent":"system","message":"cycle 25 begins"}
+{"at":"2026-12-19T09:02:21.083Z","agent":"triage","message":"aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T09:02:21.383Z","agent":"triage","message":"tirioncode/tirion: 1 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T09:02:21.939Z","agent":"triage","message":"ollama/ollama: 3 open issues read, 0 not yet triaged"}
+{"at":"2026-12-19T09:02:21.953Z","agent":"dedupe","message":"0 new issues compared, 0 possible duplicates"}
+{"at":"2026-12-19T09:02:22.202Z","agent":"deps","message":"1 packages checked, all current"}
+{"at":"2026-12-19T09:02:27.162Z","agent":"tests","message":"13 tests passed"}
+{"at":"2026-12-19T09:02:27.169Z","agent":"system","message":"cycle 25 done; 5 issues on the sheet"}
+{"at":"2026-12-19T09:15:56.948Z","agent":"report","message":"reporter agent did not answer (Model stream stalled: Model provider ollama:qwen3.5:4b sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs; 2 attempts, each stalled). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).)"}
+{"at":"2026-12-19T09:15:56.964Z","agent":"report","message":"morning report written to runs/morning-report.md"}

@@ -1,0 +1,210 @@
+2026-12-19T02:58:55.506Z  system   shift started on ollama:qwen3.5:4b; repos aayush10shah-tech/night-shift, tirioncode/tirion, ollama/ollama; ends 2026-12-19T09:13:55.504Z
+2026-12-19T02:58:55.515Z  system   cycle 1 begins
+2026-12-19T02:58:55.910Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T02:58:56.228Z  triage   tirioncode/tirion: 1 open issues read, 1 not yet triaged
+2026-12-19T02:58:56.725Z  triage   ollama/ollama: 3 open issues read, 3 not yet triaged
+2026-12-19T03:08:56.737Z  triage   tirioncode/tirion#6 skipped (the model did not answer in time); it stays in the queue
+2026-12-19T03:10:57.984Z  triage   ollama/ollama#20671 skipped (Model stream stalled: Model provider ollama:qwen3.5:4b sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs; 2 attempts, each stalled). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).); it stays in the queue
+2026-12-19T03:15:50.648Z  triage   ollama/ollama#20669 -> bug, high: Regression causing Qwen3.8:27b-mlx to fail on macOS hardware.
+2026-12-19T03:17:17.047Z  triage   ollama/ollama#20666 -> bug, normal: Windows uninstaller hangs indefinitely repeating taskkill calls for non-existent processes.
+2026-12-19T03:17:17.058Z  dedupe   2 new issues compared, 0 possible duplicates
+2026-12-19T03:17:17.442Z  deps     1 packages checked, all current
+2026-12-19T03:17:20.709Z  tests    13 tests passed
+2026-12-19T03:17:20.713Z  system   cycle 1 done; 2 issues on the sheet
+2026-12-19T03:17:20.732Z  system   cycle 2 begins
+2026-12-19T03:17:21.100Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T03:17:21.442Z  triage   tirioncode/tirion: 1 open issues read, 1 not yet triaged
+2026-12-19T03:17:21.947Z  triage   ollama/ollama: 3 open issues read, 1 not yet triaged
+2026-12-19T03:20:37.416Z  triage   tirioncode/tirion#6 -> bug, high: The Windows installer archive is missing the required tirion-sandbox-spawner.exe executable.
+2026-12-19T03:22:26.841Z  triage   ollama/ollama#20671 -> bug, high: Unquoted Windows autostart path creates a security vulnerability allowing arbitrary file execution.
+2026-12-19T03:22:26.851Z  dedupe   2 new issues compared, 0 possible duplicates
+2026-12-19T03:22:27.208Z  deps     1 packages checked, all current
+2026-12-19T03:22:29.760Z  tests    13 tests passed
+2026-12-19T03:22:29.765Z  system   cycle 2 done; 4 issues on the sheet
+2026-12-19T03:32:20.732Z  system   cycle 3 begins
+2026-12-19T03:32:21.082Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T03:32:21.436Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T03:32:21.913Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T03:32:21.929Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T03:32:22.269Z  deps     1 packages checked, all current
+2026-12-19T03:32:24.795Z  tests    13 tests passed
+2026-12-19T03:32:24.799Z  system   cycle 3 done; 4 issues on the sheet
+2026-12-19T03:47:20.733Z  system   cycle 4 begins
+2026-12-19T03:47:21.182Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T03:47:21.582Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T03:47:22.110Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T03:47:22.117Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T03:47:22.447Z  deps     1 packages checked, all current
+2026-12-19T03:47:24.965Z  tests    13 tests passed
+2026-12-19T03:47:24.969Z  system   cycle 4 done; 4 issues on the sheet
+2026-12-19T04:02:20.731Z  system   cycle 5 begins
+2026-12-19T04:02:21.089Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T04:02:21.493Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T04:02:22.061Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T04:02:22.068Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T04:02:22.421Z  deps     1 packages checked, all current
+2026-12-19T04:02:24.970Z  tests    13 tests passed
+2026-12-19T04:02:24.974Z  system   cycle 5 done; 4 issues on the sheet
+2026-12-19T04:17:20.729Z  system   cycle 6 begins
+2026-12-19T04:17:21.033Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T04:17:21.391Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T04:17:21.858Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T04:17:21.865Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T04:17:22.216Z  deps     1 packages checked, all current
+2026-12-19T04:17:24.710Z  tests    13 tests passed
+2026-12-19T04:17:24.714Z  system   cycle 6 done; 4 issues on the sheet
+2026-12-19T04:32:20.729Z  system   cycle 7 begins
+2026-12-19T04:32:21.035Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T04:32:21.808Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T04:32:22.325Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T04:32:22.333Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T04:32:22.660Z  deps     1 packages checked, all current
+2026-12-19T04:32:25.108Z  tests    13 tests passed
+2026-12-19T04:32:25.112Z  system   cycle 7 done; 4 issues on the sheet
+2026-12-19T04:47:20.729Z  system   cycle 8 begins
+2026-12-19T04:47:21.104Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T04:47:21.481Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T04:47:21.912Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T04:47:21.927Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T04:47:22.236Z  deps     1 packages checked, all current
+2026-12-19T04:47:24.623Z  tests    13 tests passed
+2026-12-19T04:47:24.627Z  system   cycle 8 done; 4 issues on the sheet
+2026-12-19T05:02:20.719Z  system   cycle 9 begins
+2026-12-19T05:02:21.010Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T05:02:21.305Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T05:02:21.757Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T05:02:21.773Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T05:02:22.113Z  deps     1 packages checked, all current
+2026-12-19T05:02:24.509Z  tests    13 tests passed
+2026-12-19T05:02:24.513Z  system   cycle 9 done; 4 issues on the sheet
+2026-12-19T05:17:20.719Z  system   cycle 10 begins
+2026-12-19T05:17:21.043Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T05:17:21.310Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T05:17:21.727Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T05:17:21.735Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T05:17:21.970Z  deps     1 packages checked, all current
+2026-12-19T05:17:24.586Z  tests    13 tests passed
+2026-12-19T05:17:24.590Z  system   cycle 10 done; 4 issues on the sheet
+2026-12-19T05:32:20.720Z  system   cycle 11 begins
+2026-12-19T05:32:21.223Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T05:32:21.649Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T05:32:22.032Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T05:32:22.049Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T05:32:22.405Z  deps     1 packages checked, all current
+2026-12-19T05:32:24.826Z  tests    13 tests passed
+2026-12-19T05:32:24.830Z  system   cycle 11 done; 4 issues on the sheet
+2026-12-19T05:47:20.718Z  system   cycle 12 begins
+2026-12-19T05:47:21.001Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T05:47:21.282Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T05:47:21.776Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T05:47:21.792Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T05:47:22.114Z  deps     1 packages checked, all current
+2026-12-19T05:47:24.539Z  tests    13 tests passed
+2026-12-19T05:47:24.543Z  system   cycle 12 done; 4 issues on the sheet
+2026-12-19T06:02:20.729Z  system   cycle 13 begins
+2026-12-19T06:02:21.016Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T06:02:21.335Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T06:02:21.763Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T06:02:21.770Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T06:02:22.066Z  deps     1 packages checked, all current
+2026-12-19T06:02:24.580Z  tests    13 tests passed
+2026-12-19T06:02:24.584Z  system   cycle 13 done; 4 issues on the sheet
+2026-12-19T06:17:20.733Z  system   cycle 14 begins
+2026-12-19T06:17:21.105Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T06:17:21.462Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T06:17:22.111Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T06:17:22.127Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T06:17:22.484Z  deps     1 packages checked, all current
+2026-12-19T06:17:25.104Z  tests    13 tests passed
+2026-12-19T06:17:25.117Z  system   cycle 14 done; 4 issues on the sheet
+2026-12-19T06:32:20.729Z  system   cycle 15 begins
+2026-12-19T06:32:21.038Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T06:32:21.390Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T06:32:21.870Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T06:32:21.877Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T06:32:22.153Z  deps     1 packages checked, all current
+2026-12-19T06:32:24.735Z  tests    13 tests passed
+2026-12-19T06:32:24.739Z  system   cycle 15 done; 4 issues on the sheet
+2026-12-19T06:47:20.724Z  system   cycle 16 begins
+2026-12-19T06:47:21.122Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T06:47:21.533Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T06:47:21.977Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T06:47:21.986Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T06:47:22.360Z  deps     1 packages checked, all current
+2026-12-19T06:47:25.263Z  tests    13 tests passed
+2026-12-19T06:47:25.267Z  system   cycle 16 done; 4 issues on the sheet
+2026-12-19T07:02:20.730Z  system   cycle 17 begins
+2026-12-19T07:02:21.037Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T07:02:21.390Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T07:02:21.903Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T07:02:21.912Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T07:02:23.207Z  deps     1 packages checked, all current
+2026-12-19T07:02:26.125Z  tests    13 tests passed
+2026-12-19T07:02:26.129Z  system   cycle 17 done; 4 issues on the sheet
+2026-12-19T07:17:20.718Z  system   cycle 18 begins
+2026-12-19T07:17:21.031Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T07:17:21.379Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T07:17:21.831Z  triage   ollama/ollama: 4 open issues read, 1 not yet triaged
+2026-12-19T07:19:49.100Z  triage   ollama/ollama#20679 -> feature, normal: User requests adding Muse Glimmer 1.5 model.
+2026-12-19T07:19:49.108Z  dedupe   1 new issues compared, 0 possible duplicates
+2026-12-19T07:19:49.328Z  deps     1 packages checked, all current
+2026-12-19T07:19:51.933Z  tests    13 tests passed
+2026-12-19T07:19:51.938Z  system   cycle 18 done; 5 issues on the sheet
+2026-12-19T07:32:20.729Z  system   cycle 19 begins
+2026-12-19T07:32:22.134Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T07:32:22.425Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T07:32:22.942Z  triage   ollama/ollama: 4 open issues read, 0 not yet triaged
+2026-12-19T07:32:22.950Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T07:32:23.558Z  deps     1 packages checked, all current
+2026-12-19T07:32:26.917Z  tests    13 tests passed
+2026-12-19T07:32:26.922Z  system   cycle 19 done; 5 issues on the sheet
+2026-12-19T07:47:20.723Z  system   cycle 20 begins
+2026-12-19T07:47:21.085Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T07:47:21.357Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T07:47:21.889Z  triage   ollama/ollama: 4 open issues read, 0 not yet triaged
+2026-12-19T07:47:21.905Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T07:47:22.233Z  deps     1 packages checked, all current
+2026-12-19T07:47:24.859Z  tests    13 tests passed
+2026-12-19T07:47:24.865Z  system   cycle 20 done; 5 issues on the sheet
+2026-12-19T08:02:20.721Z  system   cycle 21 begins
+2026-12-19T08:02:21.052Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T08:02:21.347Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T08:02:21.881Z  triage   ollama/ollama: 4 open issues read, 0 not yet triaged
+2026-12-19T08:02:21.889Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T08:02:22.276Z  deps     1 packages checked, all current
+2026-12-19T08:02:24.452Z  tests    13 tests passed
+2026-12-19T08:02:24.456Z  system   cycle 21 done; 5 issues on the sheet
+2026-12-19T08:17:20.723Z  system   cycle 22 begins
+2026-12-19T08:17:21.020Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T08:17:21.364Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T08:17:21.886Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T08:17:21.902Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T08:17:22.236Z  deps     1 packages checked, all current
+2026-12-19T08:17:24.515Z  tests    13 tests passed
+2026-12-19T08:17:24.519Z  system   cycle 22 done; 5 issues on the sheet
+2026-12-19T08:32:20.731Z  system   cycle 23 begins
+2026-12-19T08:32:21.097Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T08:32:21.420Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T08:32:21.887Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T08:32:21.900Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T08:32:22.244Z  deps     1 packages checked, all current
+2026-12-19T08:32:24.594Z  tests    13 tests passed
+2026-12-19T08:32:24.598Z  system   cycle 23 done; 5 issues on the sheet
+2026-12-19T08:47:20.725Z  system   cycle 24 begins
+2026-12-19T08:47:21.090Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T08:47:21.412Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T08:47:21.954Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T08:47:21.970Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T08:47:22.147Z  deps     1 packages checked, all current
+2026-12-19T08:47:24.683Z  tests    13 tests passed
+2026-12-19T08:47:24.687Z  system   cycle 24 done; 5 issues on the sheet
+2026-12-19T09:02:20.729Z  system   cycle 25 begins
+2026-12-19T09:02:21.083Z  triage   aayush10shah-tech/night-shift: 0 open issues read, 0 not yet triaged
+2026-12-19T09:02:21.383Z  triage   tirioncode/tirion: 1 open issues read, 0 not yet triaged
+2026-12-19T09:02:21.939Z  triage   ollama/ollama: 3 open issues read, 0 not yet triaged
+2026-12-19T09:02:21.953Z  dedupe   0 new issues compared, 0 possible duplicates
+2026-12-19T09:02:22.202Z  deps     1 packages checked, all current
+2026-12-19T09:02:27.162Z  tests    13 tests passed
+2026-12-19T09:02:27.169Z  system   cycle 25 done; 5 issues on the sheet
+2026-12-19T09:15:56.948Z  report   reporter agent did not answer (Model stream stalled: Model provider ollama:qwen3.5:4b sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs; 2 attempts, each stalled). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).)
+2026-12-19T09:15:56.964Z  report   morning report written to runs/morning-report.md
