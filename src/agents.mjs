@@ -61,13 +61,24 @@ async function ask(member, prompt) {
 }
 
 function firstJsonObject(text) {
-  const match = /\{[\s\S]*\}/.exec(text ?? "");
-  if (!match) return null;
-  try {
-    return JSON.parse(match[0]);
-  } catch {
-    return null;
+  const str = text ?? "";
+  const start = str.indexOf("{");
+  if (start === -1) return null;
+  let depth = 0;
+  for (let i = start; i < str.length; i += 1) {
+    if (str[i] === "{") depth += 1;
+    else if (str[i] === "}") {
+      depth -= 1;
+      if (depth === 0) {
+        try {
+          return JSON.parse(str.slice(start, i + 1));
+        } catch {
+          return null;
+        }
+      }
+    }
   }
+  return null;
 }
 
 /** Accept a triage answer only when its label is one we offer. */

@@ -3,8 +3,12 @@ import { execFile } from "node:child_process";
 import { promises as fs } from "node:fs";
 
 function parseVersion(text) {
-  const match = /(\d+)\.(\d+)\.(\d+)/.exec(text ?? "");
-  return match ? match.slice(1).map(Number) : null;
+  const str = String(text ?? "");
+  const parts = str.split(".");
+  if (parts.length < 3) return null;
+  const nums = parts.slice(0, 3).map((p) => Number(p.replace(/^[^\d]*/, "")));
+  if (nums.some(Number.isNaN)) return null;
+  return nums;
 }
 
 /** True when `latest` is a higher version than the one the range pins. */
